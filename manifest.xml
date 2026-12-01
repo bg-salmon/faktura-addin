@@ -13,7 +13,6 @@
   <IconUrl DefaultValue="https://bg-salmon.github.io/faktura-addin/assets/icon-64.png"/>
   <HighResolutionIconUrl DefaultValue="https://bg-salmon.github.io/faktura-addin/assets/icon-128.png"/>
   <SupportUrl DefaultValue="https://bg-salmon.github.io/faktura-addin/"/>
-  <AppDomains/>
   <Hosts>
     <Host Name="Mailbox"/>
   </Hosts>
